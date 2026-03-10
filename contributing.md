@@ -11,7 +11,7 @@ Please ensure your pull request adheres to the following guidelines:
 - Check your spelling and grammar.
 - The pull request should include a link to the package and why it should be included.
 - Patterns should be software related
-
+- Test
 
 Thank you for your suggestions!
 
